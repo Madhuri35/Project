@@ -1,0 +1,15 @@
+ result = transform_response(api_response) 
+ return jsonify(result), 200
+ if __name__ == "__main__": 
+ app.run() 
+ What to Explain Verbally (Very Important) Say something like:
+ “I first extract required keys safely using .get(), 
+ then build a new dictionary with the required structure. 
+ This avoids runtime errors and keeps the transformation logic clean and testable.” 
+ Common Follow-up Questions (Be Ready) 
+ What if a key is missing? → Use .get() with defaults. 
+ How to handle large responses? → Process only required fields, avoid copying full payload. 
+ Time complexity? → O(n) for lists, otherwise constant dictionary access. 
+ How would you unit test this? → Test transform_response() independently.
+ Pro Tip for TMO / Telecom Clients They like: Readable code No over-engineering Clear variable names 
+ Explicit transformations
